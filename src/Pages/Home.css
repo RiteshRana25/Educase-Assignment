@@ -1,0 +1,72 @@
+.Container {
+  width: 375px;
+  height: 812px;
+  margin-left: auto;
+  margin-right: auto;
+  background: #F7F8F9 0% 0% no-repeat padding-box;
+  opacity: 1;
+  position: relative;
+}
+
+
+.Container-header {
+  position: absolute;
+  top: 549px;
+  left: 20px;
+  width: 231px;
+  height: 33px;
+  text-align: left;
+  font: normal normal 500 28px/17px Rubik;
+  letter-spacing: 0px;
+  color: #1D2226;
+  opacity: 1;
+}
+
+.Container-text {
+  position: absolute;
+  top: 592px;
+  left: 20px;
+  width: 232px;
+  height: 48px;
+  /* UI Properties */
+  text-align: left;
+  font: normal normal normal 18px/26px Rubik;
+  letter-spacing: 0px;
+  color: #1D2226;
+  opacity: 0.6;
+}
+
+.Signup {
+  position: absolute;
+  top: 669px;
+  left: 20px;
+  width: 335px;
+  height: 46px;
+  /* UI Properties */
+  background: #6C25FF 0% 0% no-repeat padding-box;
+  border-radius: 6px;
+  opacity: 1;
+  color: #FFFFFF;
+  font: normal normal medium 16px/17px Rubik;
+  letter-spacing: 0px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.Login {
+  position: absolute;
+  top: 725px;
+  left: 20px;
+  width: 335px;
+  height: 46px;
+  /* UI Properties */
+  background: #6C25FF4B 0% 0% no-repeat padding-box;
+  opacity: 1;
+  text-align: center;
+  font: normal normal medium 16px/17px Rubik;
+  letter-spacing: 0px;
+  color: #1D2226;
+  border: none;
+  cursor: pointer;
+}
