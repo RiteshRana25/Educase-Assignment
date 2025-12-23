@@ -20,6 +20,7 @@
   letter-spacing: 0px;
   color: #1D2226;
   opacity: 1;
+  margin: 0;
 }
 
 .Container-text {
@@ -28,12 +29,12 @@
   left: 20px;
   width: 232px;
   height: 48px;
-  /* UI Properties */
   text-align: left;
   font: normal normal normal 18px/26px Rubik;
   letter-spacing: 0px;
   color: #1D2226;
   opacity: 0.6;
+  margin: 0;
 }
 
 .Signup {
@@ -42,7 +43,6 @@
   left: 20px;
   width: 335px;
   height: 46px;
-  /* UI Properties */
   background: #6C25FF 0% 0% no-repeat padding-box;
   border-radius: 6px;
   opacity: 1;
@@ -60,7 +60,6 @@
   left: 20px;
   width: 335px;
   height: 46px;
-  /* UI Properties */
   background: #6C25FF4B 0% 0% no-repeat padding-box;
   opacity: 1;
   text-align: center;
